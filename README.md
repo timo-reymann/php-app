@@ -1,5 +1,6 @@
 php-app
 ===
+[![Standard Readme Style](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
 [![LICENSE](https://img.shields.io/github/license/timo-reymann/php-app)](https://github.com/timo-reymann/php-app/blob/main/LICENSE)
 [![GitHub Release](https://img.shields.io/github/v/tag/timo-reymann/php-app.svg?label=version)](https://github.com/timo-reymann/php-app/releases)
 [![DockerHub](https://img.shields.io/docker/pulls/timoreymann/php-app)](https://hub.docker.com/r/timoreymann/php-app)
@@ -12,11 +13,9 @@ php-app
     Docker image for running PHP apps in a single container with nginx and PHP-fpm
 </p>
 
-## Features
-- Running as non-root
-- Run PHP apps with secure defaults
+## Install
 
-## Requirements
+### Requirements
 - [Docker](https://docs.docker.com/get-docker/)
 
 ## Usage
@@ -71,6 +70,10 @@ RUN block-multipart
 The script keeps the setting after a rebuilt image only if you run the script again.
 Remove the `RUN block-multipart` line from your Dockerfile after PHP published the fix and rebuild.
 
+## Features
+- Running as non-root
+- Run PHP apps with secure defaults
+
 ## Documentation
 
 ### Components
@@ -119,3 +122,5 @@ To get started please read the [Contribution Guidelines](./CONTRIBUTING.md).
 ### Requirements
 - [Docker](https://docs.docker.com/get-docker/)
 
+## License
+This project is licensed under the terms of the [LICENSE](./LICENSE) file.
