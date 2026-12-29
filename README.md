@@ -1,5 +1,11 @@
 php-app
 ===
+
+<p align="center">
+	<img width="300" src="https://github.com/timo-reymann/php-app/raw/main/.github/images/logo.png">
+    <br />
+</p>
+
 [![Standard Readme Style](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
 [![LICENSE](https://img.shields.io/github/license/timo-reymann/php-app)](https://github.com/timo-reymann/php-app/blob/main/LICENSE)
 [![GitHub Release](https://img.shields.io/github/v/tag/timo-reymann/php-app.svg?label=version)](https://github.com/timo-reymann/php-app/releases)
@@ -8,8 +14,6 @@ php-app
 [![Continuous build and release docker image](https://github.com/timo-reymann/php-app/actions/workflows/main.yml/badge.svg)](https://github.com/timo-reymann/php-app/actions/workflows/main.yml)
 
 <p align="center">
-	<img width="300" src="https://github.com/timo-reymann/php-app/raw/main/.github/images/logo.png">
-    <br />
     Docker image for running PHP apps in a single container with nginx and PHP-fpm
 </p>
 
